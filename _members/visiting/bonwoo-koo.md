@@ -1,9 +1,10 @@
 ---
 name: Bonwoo Koo
 image: images/members/undergrads/bonwoo-koo.jpg
-role: undergrad-isye-gt-kaist-exchange
-alumni: true
+role: visiting-ms-student-kaist
+alumni: false
 dnf: false
+visiting: true
 aliases:
   - Bonwoo Koo
 links:

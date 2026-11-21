@@ -1,9 +1,10 @@
 ---
 name: Jisoo Park
 image: images/members/undergrads/jisoo-park.jpg
-role: undergrad-bme-gt
+role: visiting-undergrad-bme-gt
 alumni: false
 dnf: false
+visiting: true
 aliases:
   - Jisoo
 ---

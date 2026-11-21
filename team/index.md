@@ -25,32 +25,46 @@ nav:
 <!-- Members -->
 {% include section.html size="wide" %}
 
-<!-- Visiting Scholar -->
-{% include list.html data="members" component="portrait" filter="role =~ /visiting-scholar/ and alumni != true and dnf != true" %}
-
 <!-- Research Scientist -->
-{% include list.html data="members" component="portrait" filter="role =~ /research-scientist/ and alumni != true" %}
+{% include list.html data="members" component="portrait" filter="role =~ /research-scientist/ and alumni != true and visiting != true" %}
 
 <!-- PostDocs -->
-{% include list.html data="members" component="portrait" filter="role =~ /postdoc/ and alumni != true" %}
+{% include list.html data="members" component="portrait" filter="role =~ /postdoc/ and alumni != true and visiting != true" %}
 
 <!-- Clinical Research Coordinator -->
-{% include list.html data="members" component="portrait" filter="role =~ /clinical-research-coordinator/ and alumni != true" %}
+{% include list.html data="members" component="portrait" filter="role =~ /clinical-research-coordinator/ and alumni != true and visiting != true" %}
 
 <!-- Software Engineers -->
-{% include list.html data="members" component="portrait" filter="role =~ /software-engineer/ and alumni != true" %}
+{% include list.html data="members" component="portrait" filter="role =~ /software-engineer/ and alumni != true and visiting != true" %}
 
 <!-- PhD Students -->
-{% include list.html data="members" component="portrait" filter="role =~ /phd/ and alumni != true and dnf != true" %}
+{% include list.html data="members" component="portrait" filter="role =~ /phd/ and alumni != true and dnf != true and visiting != true" %}
 
 <!-- MS Students -->
-{% include list.html data="members" component="portrait" filter="role =~ /masters/ and alumni != true and dnf != true" %}
+{% include list.html data="members" component="portrait" filter="role =~ /masters/ and alumni != true and dnf != true and visiting != true" %}
 
 <!-- Undergrad Student -->
-{% include list.html data="members" component="portrait" filter="role =~ /undergrad/ and alumni != true and dnf != true" %}
+{% include list.html data="members" component="portrait" filter="role =~ /undergrad/ and alumni != true and dnf != true and visiting != true" %}
 
-<!-- Visiting Student -->
-{% include list.html data="members" component="portrait" filter="role =~ /visiting-student/ and alumni != true and dnf != true" %}
+<!-- Visiting Visiting Scholar/Staff/Students -->
+{% include section.html size="wide" %}
+## Visiting Scholar/Staff/Students
+{:.center}
+
+<!-- Visiting Scholars -->
+{% include list.html data="members" component="portrait" filter="role =~ /visiting-scholar/ and visiting == true and alumni != true and dnf != true" %}
+
+<!-- Visiting Staff -->
+{% include list.html data="members" component="portrait" filter="role =~ /research-scientist|postdoc|clinical-research-coordinator|software-engineer/ and visiting == true and alumni != true and dnf != true" %}
+
+<!-- Visiting PhD Students -->
+{% include list.html data="members" component="portrait" filter="role =~ /phd/ and visiting == true and alumni != true and dnf != true" %}
+
+<!-- Visiting MS Students -->
+{% include list.html data="members" component="portrait" filter="role =~ /masters|ms-student/ and visiting == true and alumni != true and dnf != true" %}
+
+<!-- Visiting Undergrad Students -->
+{% include list.html data="members" component="portrait" filter="role =~ /undergrad/ and visiting == true and alumni != true and dnf != true" %}
 
 <!-- Alumni -->
 {% include section.html size="wide" %}

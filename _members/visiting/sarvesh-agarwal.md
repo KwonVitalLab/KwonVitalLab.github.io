@@ -1,9 +1,10 @@
 ---
 name: Sarvesh Agarwal
 image: images/members/undergrads/sarvesh-agarwal.png
-role: undergrad-neuroscience-behavioral-biology-emory
+role: visiting-undergrad-student-neuroscience-behavioral-biology-emory
 alumni: false
 dnf: false
+visiting: true
 aliases:
   - Sarvesh Agarwal
 ---

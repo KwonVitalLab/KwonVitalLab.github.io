@@ -6,13 +6,10 @@ director:
   icon: fa-solid fa-microscope
   description: Director
 
+# Staff
 pi:
   icon: fa-solid fa-microscope
   description: Principal Investigator
-
-visiting-scholar-associate-professor:
-  icon: fa-solid fa-glasses
-  description: Visiting Associate Professor, BMI, Emory
 
 research-scientist:
   icon: fa-solid fa-glasses
@@ -30,6 +27,7 @@ software-engineer:
   icon: fa-solid fa-code
   description: Software Engineer, BMI, Emory
 
+# PhD Student
 phd-csi-emory:
   icon: fa-solid fa-graduation-cap
   description: PhD Student, CSI, Emory
@@ -46,6 +44,7 @@ phd-ece-gt:
   icon: fa-solid fa-graduation-cap
   description: PhD Student, ECE, GaTech
 
+# MS Student
 masters-cs-emory:
   icon: fa-solid fa-user-graduate
   description: MS Student, CSI, Emory
@@ -61,7 +60,6 @@ masters-ece-gt:
 masters-bme-gt:
   icon: fa-solid fa-user-graduate
   description: MS Student, BME, GaTech
-
 
 # undergrad:
 #   icon: fa-solid fa-user-graduate
@@ -135,9 +133,30 @@ undergrad-neuroscience-behavioral-biology-emory:
   icon: fa-solid fa-pen-nib
   description: Undergrad Student, Neuroscience and Behavioral Biology, Emory
 
-visiting-student:
+# Visiting 
+visiting-associate-professor:
   icon: fa-solid fa-glasses
-  description: Visiting Student, BMI, Emory
+  description: Visiting Associate Professor, BMI, Emory
+
+visiting-phd-student-gt-ece:
+  icon: fa-solid fa-glasses
+  description: Visiting PhD Student, ECE, GaTech
+
+visiting-ms-student-kaist:
+  icon: fa-solid fa-glasses
+  description: Visiting MS Student, CS, KAIST
+
+visiting-undergrad-student-neuroscience-behavioral-biology-emory:
+  icon: fa-solid fa-glasses
+  description: Visiting Undergrad Student, Neuroscience and Behavioral Biology, Emory
+
+visiting-undergrad-bme-gt:
+  icon: fa-solid fa-glasses
+  description: Visiting Undergrad Student, BME, Emory & GaTech
+
+visiting-undergrad-cs-gt:
+  icon: fa-solid fa-glasses
+  description: Visiting Undergrad Student, CS, GaTech
 
 mascot:
   icon: fa-solid fa-dog

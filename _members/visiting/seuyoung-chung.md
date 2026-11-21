@@ -1,9 +1,10 @@
 ---
 name: Seuyoung Chung
 image: images/members/visiting/seuyoung-chung.png
-role: visiting-student
+role: visiting-undergrad-cs-gt
 alumni: false
 dnf: false
+visiting: true
 aliases:
   - Seuyoung
 links:
