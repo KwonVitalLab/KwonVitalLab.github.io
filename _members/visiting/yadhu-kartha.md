@@ -4,6 +4,7 @@ image: images/members/phd-students/yadhu-kartha.jpg
 role: phd-ml-gt
 alumni: false
 dnf: false
+visiting: true
 aliases:
   - Yadhu Kartha
 links:
