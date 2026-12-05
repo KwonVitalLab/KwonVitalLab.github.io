@@ -52,35 +52,70 @@ td, th {
 Our previous and current sponsors or collaborators include:
 {:.center}
 
+{% capture col1 %} 
 <!-- BRAINS -->
-{% include portrait.html name="Center for Brain and Behavior AI for Neurohealth Science and Support (BRAINS)" lookup="https://med.emory.edu/departments/biomedical-informatics/research/brains/index.html" image="images/sponsors/BRAINS-logo.png" style="small" %}
+{% include figure.html image="images/sponsors/BRAINS-logo.png" caption="Center for Brain and Behavior AI for Neurohealth Science and Support (BRAINS)" width="50%" %} 
+<!-- TCFD -->
+{% include figure.html image="images/sponsors/tcfd.png" caption="The Center for Discovery" width="50%" %} 
+<!-- Shepherd Center -->
+{% include figure.html image="images/sponsors/shepherd-vertical-logo.webp" caption="Shepherd Center" width="50%" %} 
+<!-- Black Emory Impact Circle -->
+{% include figure.html image="images/sponsors/black_emory_impact_circle.png" caption="Black Emory Impact Circle" width="50%" %} 
+{% endcapture %} 
+
+{% capture col2 %} 
+<!-- Shriners -->
+{% include figure.html image="images/sponsors/sc_logo_vert_3c.png" caption="Shriners Children's" width="50%" %} 
+<!-- GA CTSA -->
+{% include figure.html image="images/sponsors/zf4iC9VF_400x400.jpg" caption="Georgia CTSA" width="50%" %} 
+<!-- NM4R -->
+{% include figure.html image="images/sponsors/nm4r.png" caption="National Center of Neuromodulation for Rehabilitation" width="50%" %} 
+<!-- McCamish -->
+{% include figure.html image="images/sponsors/McCamishPD.jpeg" caption="McCamish Parkinson's Disease Innovation Program" width="50%" %} 
+{% endcapture %} 
+
+{% capture col3 %} 
+<!-- Cox -->
+{% include figure.html image="images/sponsors/cox.jpeg" caption="The James M. Cox Foundation" width="50%" %} 
+<!-- NIH -->
+{% include figure.html image="images/sponsors/nih.jpg" caption="National Institutes of Health" width="50%" %} 
+<!-- Oracle -->
+{% include figure.html image="images/sponsors/oracle.webp" caption="Oracle Research" width="50%" %} 
+<!-- Goizueta Alzheimer’s Disease Research Center -->
+{% include figure.html image="images/sponsors/GADRC.jpg" caption="Goizueta Alzheimer’s Disease Research Center (GADRC)" width="50%" %} 
+{% endcapture %} 
+
+{% include cols.html col1=col1 col2=col2 col3=col3 %}
+
+<!-- BRAINS -->
+<!-- {% include portrait.html name="Center for Brain and Behavior AI for Neurohealth Science and Support (BRAINS)" lookup="https://med.emory.edu/departments/biomedical-informatics/research/brains/index.html" image="images/sponsors/BRAINS-logo.png" style="small" %} -->
 
 <!-- TCFD -->
-{% include portrait.html name="The Center for Discovery" lookup="https://thecenterfordiscovery.org/" image="images/sponsors/tcfd.png" style="small" %}
+<!-- {% include portrait.html name="The Center for Discovery" lookup="https://thecenterfordiscovery.org/" image="images/sponsors/tcfd.png" style="small" %} -->
 
 <!-- Shepherd Center -->
-{% include portrait.html name="Shepherd Center" lookup="https://shepherd.org/" image="images/sponsors/shepherd-vertical-logo.webp" style="small" %}
-
-<!-- GA CTSA -->
-{% include portrait.html name="Shriners Children's" lookup="https://www.shrinerschildrens.org/en" image="images/sponsors/sc_logo_vert_3c.png" style="small" %}
+<!-- {% include portrait.html name="Shepherd Center" lookup="https://shepherd.org/" image="images/sponsors/shepherd-vertical-logo.webp" style="small" %} -->
 
 <!-- Shriners -->
-{% include portrait.html name="Georgia CTSA" lookup="https://georgiactsa.org/" image="images/sponsors/zf4iC9VF_400x400.jpg" style="small" %}
+<!-- {% include portrait.html name="Shriners Children's" lookup="https://www.shrinerschildrens.org/en" image="images/sponsors/sc_logo_vert_3c.png" style="small" %} -->
+
+<!-- GA CTSA -->
+<!-- {% include portrait.html name="Georgia CTSA" lookup="https://georgiactsa.org/" image="images/sponsors/zf4iC9VF_400x400.jpg" style="small" %} -->
 
 <!-- NM4R -->
-{% include portrait.html name="National Center of Neuromodulation for Rehabilitation" lookup="https://chp.musc.edu/research/centers/nc-nm4r" image="images/sponsors/nm4r.png" style="small" %}
+<!-- {% include portrait.html name="National Center of Neuromodulation for Rehabilitation" lookup="https://chp.musc.edu/research/centers/nc-nm4r" image="images/sponsors/nm4r.png" style="small" %} -->
 
 <!-- McCamish -->
-{% include portrait.html name="McCamish Parkinson's Disease Innovation Program" lookup="https://parkinsons.gatech.edu/" image="images/sponsors/McCamishPD.jpeg" style="small" %}
+<!-- {% include portrait.html name="McCamish Parkinson's Disease Innovation Program" lookup="https://parkinsons.gatech.edu/" image="images/sponsors/McCamishPD.jpeg" style="small" %} -->
 
 <!-- Cox -->
-{% include portrait.html name="The James M. Cox Foundation" lookup="https://www.coxenterprises.com/our-impact/james-m-cox-foundation" image="images/sponsors/cox.jpeg" style="small" %}
+<!-- {% include portrait.html name="The James M. Cox Foundation" lookup="https://www.coxenterprises.com/our-impact/james-m-cox-foundation" image="images/sponsors/cox.jpeg" style="small" %} -->
 
 <!-- NIH -->
-{% include portrait.html name="National Institutes of Health" lookup="https://www.nih.gov/" image="images/sponsors/nih.jpg" style="small" %}
+<!-- {% include portrait.html name="National Institutes of Health" lookup="https://www.nih.gov/" image="images/sponsors/nih.jpg" style="small" %} -->
 
 <!-- Oracle -->
-{% include portrait.html name="Oracle Research" lookup="https://www.oracle.com/research/" image="images/sponsors/oracle.webp" style="small" %}
+<!-- {% include portrait.html name="Oracle Research" lookup="https://www.oracle.com/research/" image="images/sponsors/oracle.webp" style="small" %} -->
 
 <!-- Black Emory Impact Circle -->
-{% include portrait.html name="Black Emory Impact Circle" lookup="https://together.emory.edu/black-emory-impact-circle" image="images/sponsors/black_emory_impact_circle.png" style="small" %}
+<!-- {% include portrait.html name="Black Emory Impact Circle" lookup="https://together.emory.edu/black-emory-impact-circle" image="images/sponsors/black_emory_impact_circle.png" style="small" %} -->
