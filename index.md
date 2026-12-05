@@ -45,6 +45,23 @@ td, th {
 
 {% include section.html %}
 
+## Selected Publications
+{:.center}
+
+{% include citation.html lookup="doi:10.1145/3341163.3347744" %} 
+{% include citation.html lookup="doi:10.1145/3411841" %} 
+{% include citation.html lookup="doi:10.1145/3678545" %} 
+{% include citation.html lookup="doi:10.1109/JISPIN.2023.3337189" %} 
+{% include citation.html lookup="doi:10.1109/JISPIN.2024.3354248" %} 
+{% include citation.html lookup="doi:10.1101/2025.05.23.25327218" %} 
+{% include citation.html lookup="AIGaitor" %} 
+{% include citation.html lookup="TAMI" %} 
+{% include citation.html lookup="Rodda" %} 
+{% include citation.html lookup="doi:10.1002/dad2.70085" %} 
+{% include citation.html lookup="doi:10.3390/s23041766" %} 
+
+{% include section.html %}
+
 
 ## Acknowledgments
 {:.center}

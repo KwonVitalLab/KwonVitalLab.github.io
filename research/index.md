@@ -49,8 +49,6 @@ nav:
 %}
 
 
-
-
 <!-- [Machine Learning for Human Activity Recognition](#machine-learning-for-human-activity-recognition) 
 
 [Edge Computing and Machine Learning Framework Using Multi-modal Ambient, Mobile, and Wearable Sensors](#edge-computing-and-machine-learning-framework-using-multi-modal-ambient-mobile-and-wearable-sensors)
