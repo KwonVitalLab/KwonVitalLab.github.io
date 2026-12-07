@@ -120,6 +120,9 @@ nav:
 
 {% capture content %}
 
+<!-- Fall 2026 Lab Dinner -->
+{% include figure.html image="images/socials/dinner-2026.12.04.jpeg" width="100%" %}
+
 <!-- AMIA 2026 -->
 {% include figure.html image="images/conferences/amia_2026/de9ea2cb-e9ce-4eaf-a4dd-ea442167c3d6.JPG" width="60%" %}
 {% include figure.html image="images/conferences/amia_2026/Image.jpeg" width="100%" %}
