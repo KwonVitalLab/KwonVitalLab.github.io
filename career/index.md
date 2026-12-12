@@ -81,7 +81,7 @@ Candidates are required to have a strong background in at least one of the follo
 - A strong sense of responsibility to complete research in a timely manner is required.
 
 We are looking for candidates who plan to work with us in person for at least a year.
-If you are interested in working in ViTAL lab and consider having relevant skill sets, please apply to [Emory Careers](https://faculty-emory.icims.com/jobs/108198/post-doctoral-fellow---department-of-biomedical-informatics/job?mobile=false&width=1140&height=500&bga=true&needsRedirect=false&jan1offset=-300&jun1offset=-240) or contact [Hyeok](mailto:hyeokhyen.kwon@emory.edu).
+If you are interested in working in ViTAL lab and consider having relevant skill sets, please send your CV to [Hyeok](mailto:hyeokhyen.kwon@emory.edu).
 Let's have a chat! 
 
 <!-- ## Internships/Research Associate
