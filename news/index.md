@@ -96,6 +96,7 @@ td, th {
 | 2023/05/10 | : 🖋 Our collaborative work with [Emory Brain Health Motion Analysis Lab](https://www.facebook.com/BrainHealthMotionLab/) is featured in [Oracle for Research Blog](https://blogs.oracle.com/research/post/emory-university-uses-oracle-cloud-to-monitor-disorders-like-parkinsons?source=:so:tw:or:awr:ore:::OfR_Social_ParkinsonsResearchEmory_CS&SC=:so:tw:or:awr:ore:::OfR_Social_ParkinsonsResearchEmory_CS&pcode=). | 
 | 2023/05/02 | : 🎙 Invited talk for Ubiquitous Intelligent System in Healthcare at [AI Colloquium @ DGIST](https://ai-dgist.github.io/). | 
 | 2023/04/24 | : 📖 We presented [XAI4FOG](https://www.aan.com/MSA/Public/Events/AbstractDetails/54892) and [XAI4PDsubtypes](https://www.aan.com/MSA/Public/Events/AbstractDetails/54898) at [American Academy of Neurology Annual Meeting (AANAM)](https://www.aan.com/events/annual-meeting) | 
+| 2023/04/01 | : 🎓 Hyeok Kwon started his appointment as an Assistant Professor of Biomedical Informatics at Emory University School of Medicine and as a Program Faculty member of Computer Science and Informatics at Emory University. | 
 | 2023/02/04 | : 📖 [XAI4FOG](https://www.mdpi.com/1424-8220/23/4/1766) is published at Sensors | 
 | 2023/02/03 | : 🎙 Invited talk for XAI for Freezing-of-Gait in Parkinsonism at [Coulter BME](https://bme.gatech.edu/bme/) Seminar Series. | 
 | 2023/01/18 | : 📖 XAI4FOG is now online at medRxiv. | 
@@ -106,6 +107,7 @@ td, th {
 | 2022/03/09 | : 🖋 IMUTube is introduced in [Oracle for Research Blog](https://blogs.oracle.com/research/post/georgia-institute-of-technology-uses-oracle-cloud-to-convert-videos-into-behavioral-data) | 
 | 2022/03/03 | : 💡 [IMUTube Patent](https://patents.google.com/patent/US20220066544A1/en) is published. | 
 | 2022/01/20 | : 🎙 Invited talk for IMUTube at [HCI@KAIST](https://hci.kaist.ac.kr/) | 
+| 2022/01/03 | : 🎓 Hyeok Kwon started his appointment as an PostDoctoral Fellow of Biomedical Informatics at Emory University School of Medicine. | 
 | 2021/12/18 | : 🎓 Hyeok Kwon graduated from PhD program in Computer Science at Georgia Institute of Technology. | 
 | 2021/12/13 | : 📖 [Complex Deep Model for HAR with IMUTube (Sensors 2021)](https://www.mdpi.com/1424-8220/21/24/8337) is online. | 
 | 2021/09/24 | : 🏆 Dr. Kwon was named a finalist for [Gaetano Borriello Outstanding Student Award](https://ubicomp.org/sc/) at [Ubicomp 2021](https://ubicomp.org/ubicomp2021/) | 
