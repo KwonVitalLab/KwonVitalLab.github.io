@@ -120,6 +120,10 @@ nav:
 
 {% capture content %}
 
+<!-- NeurIPS -->
+{% include figure.html image="images/conferences/neurips_2026/IMG_2249.jpeg" width="100%" %}
+{% include figure.html image="images/conferences/neurips_2026/IMG_1411.jpg" width="100%" %}
+
 <!-- Fall 2026 Lab Dinner -->
 {% include figure.html image="images/socials/dinner-2026.12.04.jpeg" width="100%" %}
 
