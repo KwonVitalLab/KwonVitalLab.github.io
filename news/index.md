@@ -106,6 +106,7 @@ td, th {
 | 2022/03/09 | : 🖋 IMUTube is introduced in [Oracle for Research Blog](https://blogs.oracle.com/research/post/georgia-institute-of-technology-uses-oracle-cloud-to-convert-videos-into-behavioral-data) | 
 | 2022/03/03 | : 💡 [IMUTube Patent](https://patents.google.com/patent/US20220066544A1/en) is published. | 
 | 2022/01/20 | : 🎙 Invited talk for IMUTube at [HCI@KAIST](https://hci.kaist.ac.kr/) | 
+| 2021/12/18 | : 🎓 Hyeok Kwon graduated from PhD program in Computer Science at Georgia Institute of Technology. | 
 | 2021/12/13 | : 📖 [Complex Deep Model for HAR with IMUTube (Sensors 2021)](https://www.mdpi.com/1424-8220/21/24/8337) is online. | 
 | 2021/09/24 | : 🏆 Dr. Kwon was named a finalist for [Gaetano Borriello Outstanding Student Award](https://ubicomp.org/sc/) at [Ubicomp 2021](https://ubicomp.org/ubicomp2021/) | 
 | 2021/09/20 | : 🏆 Dr. Kwon successfully defended my Ph.D. Dissertation. | 
@@ -116,6 +117,8 @@ td, th {
 | 2019/09/10 | : 🏆 Awarded consolation prize (4th place) from Emteq Activity Recognition Challenge 2019 | 
 | 2019/09/06 | : 📖 [Label jitter (ISWC 2019)](https://github.com/hyeokhyen/sat) code, model, dataset and paper are online | 
 | 2018/10/10 | : 📖 [Structure ECDF (ISWC 2018)](https://sites.google.com/site/structureecdf/) code and paper are online | 
+| 2016/08/19 | : 🎓 Hyeok Kwon graduated from MS program in Electrical Engineering at Korea Advanced Institute of Science adn Technology (KAIST). | 
 | 2016/05/02 | : 🏆 Awarded [Samsung Ph.D. Scholarship](http://www.ssscholarship.com/) | 
+| 2013/08/13 | : 🎓 Hyeok Kwon graduated from BS program in Electronic Engineering at Sogang University. | 
 
 {% include section.html %}
