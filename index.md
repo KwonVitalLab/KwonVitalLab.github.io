@@ -13,6 +13,7 @@ For [Ph.D. application](https://kwonvitallab.github.io/career/#phd-student), ple
 <!-- For [Ph.D. application](https://kwonvitallab.github.io/career/#phd-student), please check *[Emory CS](https://computerscience.emory.edu/graduate-phd/csi-phd-programs.html#row4)* and *[GT ML/BME](https://ml.gatech.edu/admissions)* programs.  -->
 <br>
 For [PostDoc application](https://kwonvitallab.github.io/career/#postdoc), please apply through the [Emory Career](https://faculty-emory.icims.com/jobs/172904/post-doctoral-fellow/job). 
+(‼️⚠️ I am currently working with Emory OIT to fix the 504 Gateway Timeout error for the Emory Career page. Please try again in the next few days. Sorry for the inconvenience.)
 <!-- Please contact [Dr. Kwon](mailto:hyeokhyen.kwon@gatech.edu) or apply for those programs, if you are interested in **Computer Vision**, **Ubiquitous Computing**, and **Machine Learning** techniques for **Health Analytics**. -->
 {% endcapture %}
 {% capture content %} {{ recruiting }}{% endcapture %}
