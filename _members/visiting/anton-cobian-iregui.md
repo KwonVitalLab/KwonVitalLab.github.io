@@ -1,6 +1,6 @@
 ---
 name: Anton Cobian Iregui 
-image: images/members/ms-students/anton-cobian-iregui.png
+image: images/members/visiting/anton-cobian-iregui.png
 role: masters-ece-gt
 alumni: false
 dnf: false

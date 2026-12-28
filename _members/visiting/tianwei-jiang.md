@@ -1,6 +1,6 @@
 ---
 name: Tianwei Jiang
-image: images/members/phd-students/tianwei-jiang.jpg
+image: images/members/visiting/tianwei-jiang.jpg
 role: visiting-phd-student-gt-ece
 alumni: false
 dnf: false

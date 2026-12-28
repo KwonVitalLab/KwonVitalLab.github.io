@@ -1,6 +1,6 @@
 ---
 name: Bonwoo Koo
-image: images/members/undergrads/bonwoo-koo.jpg
+image: images/members/visiting/bonwoo-koo.jpg
 role: visiting-ms-student-kaist
 alumni: false
 dnf: false
